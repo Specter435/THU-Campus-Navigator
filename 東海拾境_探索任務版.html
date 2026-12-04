@@ -12,7 +12,7 @@ $('closePlace').onclick=()=>$('placeDialog').close();$('placeDialog').addEventLi
 $('locatePlace').onclick=()=>{if(!activePlace)return;show(activePlace);$('placeDialog').close();$('maptitle').scrollIntoView({behavior:'smooth'})};$('destinationPlace').onclick=()=>{if(!activePlace)return;show(activePlace);$('placeDialog').close();$('end').scrollIntoView({behavior:'smooth'});$('end').focus({preventScroll:true})};$('originPlace').onclick=()=>{if(!activePlace)return;$('start').value=placeLabel(activePlace);$('placeDialog').close();$('start').scrollIntoView({behavior:'smooth'});$('start').focus({preventScroll:true})};
 
 
-// 人文探索紀錄：不依賴任何網路服務
+// 人文探索紀錄：不依賴任何網路服務 
 const missionDefinitions={"路思義教堂": ["文化保存與公共使用", "你認為路思義教堂周圍的草坪，應如何兼顧文化保存、安靜氛圍與學生休閒？請提出一個具體做法。"], "文理大道": ["道路也是生活場域", "除了讓人通行，文理大道還承載哪些校園生活？你會如何改善它的休憩、無障礙或人流體驗？"], "東海牧場": ["農牧教育與動物福利", "如果要讓更多人認識牧場的教育價值，又不干擾動物，你會怎麼安排參訪動線與解說？"], "東海馬場": ["人與動物的界線", "馬場為什麼需要區分開放參觀區與動物活動區？請設計一項兼顧教育與安全的規則。"], "圖書館": ["共享資源與空間公平", "圖書館應如何兼顧需要安靜閱讀與需要合作討論的同學？請提出一個空間安排構想。"], "中正紀念堂": ["歷史記憶與多元觀點", "一座具有紀念意義的校園建築，應如何讓不同世代的學生理解它的名稱與歷史？你會設計什麼樣的介紹方式？"]};
 const missionStorageKey='thu-humanities-missions-v1';
 let missionRecords={};
